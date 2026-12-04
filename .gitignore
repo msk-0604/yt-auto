@@ -1,0 +1,7 @@
+output/*/work/
+__pycache__/
+.venv/
+venv/
+*.env
+.env*
+secrets/
